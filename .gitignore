@@ -1,0 +1,5 @@
+work/
+transcript
+*.wlf
+*.o
+*.exe
